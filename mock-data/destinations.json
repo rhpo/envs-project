@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Alger",
+    "region": "North Coast",
+    "description": "Capitale, Casbah UNESCO, Notre-Dame d'Afrique, Mémorial des Martyrs.",
+    "mainAttractions": ["Casbah UNESCO", "Notre-Dame d'Afrique", "Mémorial des Martyrs", "Jardin d'Essai", "Musée du Bardo"],
+    "bestSeason": "Printemps, Été",
+    "averageTemperatures": {"printemps": 18, "été": 28, "automne": 20, "hiver": 12},
+    "photo": "alger.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Oran",
+    "region": "North Coast",
+    "description": "Fort Santa Cruz, promenade du front de mer, berceau du RAÏ.",
+    "mainAttractions": ["Fort Santa Cruz", "Promenade du front de mer", "RAÏ music", "Théâtre régional", "Place du 1er Novembre"],
+    "bestSeason": "Printemps, Été",
+    "averageTemperatures": {"printemps": 19, "été": 30, "automne": 21, "hiver": 13},
+    "photo": "oran.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Annaba",
+    "region": "North Coast",
+    "description": "Basilique Saint Augustin, plages de Seraïdi, montagnes.",
+    "mainAttractions": ["Basilique Saint Augustin", "Plages de Seraïdi", "Montagnes de l'Edough", "Ruines d'Hippone", "Cours de la Révolution"],
+    "bestSeason": "Été",
+    "averageTemperatures": {"printemps": 17, "été": 27, "automne": 19, "hiver": 11},
+    "photo": "annaba.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Tipaza",
+    "region": "North Coast",
+    "description": "Ruines romaines UNESCO, sites archéologiques côtiers, plages.",
+    "mainAttractions": ["Ruines romaines UNESCO", "Sites archéologiques", "Plages", "Tombeau de la Chrétienne", "Musée archéologique"],
+    "bestSeason": "Printemps, Été",
+    "averageTemperatures": {"printemps": 18, "été": 28, "automne": 20, "hiver": 13},
+    "photo": "tipaza.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Jijel",
+    "region": "North Coast",
+    "description": "Grottes d'Aokas, plages paradisiaques, Corniche Jijelienne.",
+    "mainAttractions": ["Grottes d'Aokas", "Plages", "Corniche Jijelienne", "Parc national de Taza", "Grande Phare"],
+    "bestSeason": "Été",
+    "averageTemperatures": {"printemps": 17, "été": 28, "automne": 19, "hiver": 12},
+    "photo": "jijel.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Skikda",
+    "region": "North Coast",
+    "description": "Plages méditerranéennes, corniche côtière, charme portuaire.",
+    "mainAttractions": ["Plages", "Corniche côtière", "Port de Skikda", "Théâtre romain", "Cap de Fer"],
+    "bestSeason": "Été",
+    "averageTemperatures": {"printemps": 18, "été": 29, "automne": 20, "hiver": 12},
+    "photo": "skikda.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Tamanrasset",
+    "region": "Sahara & South",
+    "description": "Montagnes du Hoggar, lever de soleil Assekrem, culture touarègue.",
+    "mainAttractions": ["Montagnes du Hoggar", "Assekrem lever de soleil", "Culture Touareg", "Ermitage du Père de Foucauld", "Marché traditionnel"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 25, "été": 35, "automne": 22, "hiver": 18},
+    "photo": "tamanrasset.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Djanet",
+    "region": "Sahara & South",
+    "description": "Tassili n'Ajjer UNESCO, art rupestre préhistorique, paysages désertiques.",
+    "mainAttractions": ["Tassili n'Ajjer UNESCO", "Art rupestre", "Paysages désertiques", "Oasis de Djanet", "Formations rocheuses"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 26, "été": 36, "automne": 23, "hiver": 16},
+    "photo": "djanet.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Ghardaïa",
+    "region": "Sahara & South",
+    "description": "Vallée du M'Zab UNESCO, architecture traditionnelle unique, marchés anciens.",
+    "mainAttractions": ["Vallée du M'Zab UNESCO", "Architecture traditionnelle", "Marchés anciens", "Mosquée Sidi Brahim", "Palmeraies"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 24, "été": 38, "automne": 25, "hiver": 15},
+    "photo": "ghardaia.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Timimoun",
+    "region": "Sahara & South",
+    "description": "Oasis rouge, dunes sahariennes, ksour traditionnels, palmeraies.",
+    "mainAttractions": ["Oasis rouge", "Dunes sahariennes", "Ksour traditionnels", "Palmeraies", "Lac salé"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 27, "été": 40, "automne": 26, "hiver": 17},
+    "photo": "timimoun.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Béchar",
+    "region": "Sahara & South",
+    "description": "Porte du désert, palmeraies verdoyantes, dunes du Grand Erg Occidental.",
+    "mainAttractions": ["Porte du désert", "Palmeraies", "Grand Erg Occidental", "Mosquée Sidi Boumediene", "Taghit"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 26, "été": 39, "automne": 24, "hiver": 16},
+    "photo": "bechar.jpg"
+  },
+  {
+    "id": 12,
+    "name": "El Oued",
+    "region": "Sahara & South",
+    "description": "Ville aux mille coupoles, architecture unique, dunes de sable.",
+    "mainAttractions": ["Ville aux mille coupoles", "Architecture unique", "Dunes de sable", "Marché Souk El Djemaa", "Oasis"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 25, "été": 37, "automne": 24, "hiver": 14},
+    "photo": "el-oued.png"
+  },
+  {
+    "id": 13,
+    "name": "Biskra",
+    "region": "Sahara & South",
+    "description": "Porte du Sahara, oasis des Ziban, palmeraies de dattes, thermes.",
+    "mainAttractions": ["Porte du Sahara", "Oasis des Ziban", "Palmeraies de dattes", "Thermes", "Canyon de Rhoufi"],
+    "bestSeason": "Printemps, Automne",
+    "averageTemperatures": {"printemps": 24, "été": 36, "automne": 23, "hiver": 15},
+    "photo": "biskra.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Constantine",
+    "region": "Interior & Mountains",
+    "description": "Ville des ponts suspendus, pont Sidi M'Cid, vieille ville historique.",
+    "mainAttractions": ["Ponts suspendus", "Pont Sidi M'Cid", "Vieille ville", "Palais du Bey", "Monument aux Morts"],
+    "bestSeason": "Printemps, Automne",
+    "averageTemperatures": {"printemps": 16, "été": 28, "automne": 18, "hiver": 8},
+    "photo": "constantine.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Tlemcen",
+    "region": "Interior & Mountains",
+    "description": "Architecture islamique, Grande Mosquée, plateau Lalla Setti, Mansourah.",
+    "mainAttractions": ["Architecture islamique", "Grande Mosquée", "Plateau Lalla Setti", "Mansourah", "Grottes de Beni Add"],
+    "bestSeason": "Printemps, Automne",
+    "averageTemperatures": {"printemps": 17, "été": 29, "automne": 19, "hiver": 10},
+    "photo": "tlemcen.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Batna",
+    "region": "Interior & Mountains",
+    "description": "Timgad ruines romaines UNESCO, porte des montagnes des Aurès.",
+    "mainAttractions": ["Timgad ruines romaines UNESCO", "Montagnes des Aurès", "Belezma National Park", "Arc de Trajan", "Médina"],
+    "bestSeason": "Printemps, Automne",
+    "averageTemperatures": {"printemps": 15, "été": 27, "automne": 17, "hiver": 7},
+    "photo": "batna.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Sétif",
+    "region": "Interior & Mountains",
+    "description": "Djémila ruines romaines UNESCO, hauts plateaux, monuments historiques.",
+    "mainAttractions": ["Djémila ruines romaines UNESCO", "Hauts plateaux", "Parc d'attractions Aïn El Fouara", "Musée", "Place de l'Indépendance"],
+    "bestSeason": "Printemps, Automne",
+    "averageTemperatures": {"printemps": 14, "été": 26, "automne": 16, "hiver": 6},
+    "photo": "setif.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Tizi Ouzou",
+    "region": "Interior & Mountains",
+    "description": "Montagnes de Kabylie, villages berbères traditionnels, nature préservée.",
+    "mainAttractions": ["Montagnes de Kabylie", "Villages berbères", "Nature", "Djurdjura National Park", "Lac Taksebt"],
+    "bestSeason": "Printemps, Été",
+    "averageTemperatures": {"printemps": 16, "été": 27, "automne": 18, "hiver": 9},
+    "photo": "tizi-ouzou.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Béjaïa Montagnes",
+    "region": "Interior & Mountains",
+    "description": "Forêt d'Akfadou, sommet Gouraya, sentiers de randonnée panoramiques.",
+    "mainAttractions": ["Forêt d'Akfadou", "Sommet Gouraya", "Randonnées", "Cascades", "Villages de montagne"],
+    "bestSeason": "Printemps, Été",
+    "averageTemperatures": {"printemps": 16, "été": 26, "automne": 18, "hiver": 10},
+    "photo": "bejaia-mountains.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Chréa",
+    "region": "Interior & Mountains",
+    "description": "Parc national, montagnes de l'Atlas, station de ski, forêts de cèdres.",
+    "mainAttractions": ["Parc national", "Atlas", "Station de ski", "Forêts de cèdres", "Sentiers de randonnée"],
+    "bestSeason": "Hiver",
+    "averageTemperatures": {"printemps": 12, "été": 22, "automne": 14, "hiver": 4},
+    "photo": "chrea.jpg"
+  }
+]

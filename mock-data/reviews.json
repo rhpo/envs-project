@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "type": "destination",
+    "targetId": 1,
+    "rating": 5,
+    "text": "Alger est magnifique, la Casbah est à voir absolument!",
+    "date": "2025-10-01",
+    "userName": "Amine B.",
+    "userPhoto": "amine.jpg"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "type": "hotel",
+    "targetId": 1,
+    "rating": 4,
+    "text": "Hôtel El Aurassi très confortable, vue superbe.",
+    "date": "2025-09-15",
+    "userName": "Sonia K.",
+    "userPhoto": "sonia.jpg"
+  }
+]

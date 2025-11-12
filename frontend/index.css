@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap');
+
+.bg-royalblue {
+  background-color: royalblue;
+}
+
+.text-royalblue {
+  color: royalblue;
+}
+
+/* Classe utilitaire pour les lecteurs d'écran */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Focus visible pour navigation clavier */
+*:focus-visible {
+  outline: 2px solid #22c55e;
+  outline-offset: 2px;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-family: 'Montserrat', 'Arial', sans-serif;
+  background-color: #FFFBF5;
+  color: #444444;
+}
+
+/* Icon utilities to replace emojis */
+.icon-location {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.2em;
+  height: 1.2em;
+  background: linear-gradient(135deg, #D4A574 0%, #C17D47 100%);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  position: relative;
+}
+.icon-location::after {
+  content: '';
+  position: absolute;
+  width: 0.6em;
+  height: 0.6em;
+  background: white;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.icon-star {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.681) !important; backdrop-filter: blur(20px) !important;
+}
+
+/* Print styles for clean PDF output */
+@media print {
+  nav, footer, .fixed, .sticky, .no-print { display: none !important; }
+  body { background: #fff !important; }
+  .bg-card, .bg-section, .bg-cream { background: #fff !important;  }
+
+  .text-oasis, .text-text, .text-secondary { color: #000 !important; }
+  .container { width: 100% !important; padding: 0 12mm !important; }
+}
+

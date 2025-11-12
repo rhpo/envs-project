@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "email": "amine@example.com",
+    "password": "$2a$10$examplehash",
+    "fullName": "Amine Benali",
+    "phone": "+213 661 23 45 67",
+    "wilaya": "Alger"
+  },
+  {
+    "id": 2,
+    "email": "sonia@example.com",
+    "password": "$2a$10$examplehash2",
+    "fullName": "Sonia Khelifi",
+    "phone": "+213 662 34 56 78",
+    "wilaya": "Oran"
+  }
+]

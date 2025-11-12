@@ -1,9 +1,9 @@
 const jwt = require('jsonwebtoken');
 
 /**
- * Génère un token JWT pour un utilisateur
- * @param {string} userId - ID de l'utilisateur
- * @returns {string} Token JWT
+ * Generates a JWT token for a user.
+ * @param {string} userId - ID of the user.
+ * @returns {string} JWT token.
  */
 const generateToken = (userId) => {
   return jwt.sign(

@@ -1,6 +1,15 @@
 const mongoose = require('mongoose');
 let MongoMemoryServer; // chargé à la demande
 
+/**
+ * Sanitize a URI for logging by obscuring sensitive information.
+ *
+ * The function checks if the provided URI is valid. If valid, it creates a new URL object and obscures the username and password if they exist.
+ * If the URI is invalid or empty, it returns the original URI or an empty string.
+ *
+ * @param uri - The URI to be sanitized.
+ * @returns The sanitized URI as a string, or an empty string if the input is falsy.
+ */
 const sanitizeUriForLog = (uri) => {
   if (!uri) return '';
   try {
